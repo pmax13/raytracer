@@ -1,0 +1,10 @@
+# Build files
+build/
+
+# Backup
+*~
+
+# Compiled files
+*.o
+*.a
+*.so
