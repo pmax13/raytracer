@@ -6,10 +6,10 @@ Vec3 Ray::at(double t) const {
     return origin_ + (t * direction_);
 }
 
-const Vec3& Ray::origin() const {
+Vec3 Ray::origin() const {
     return origin_;
 }
 
-const Vec3& Ray::direction() const {
+Vec3 Ray::direction() const {
     return direction_;
 }
